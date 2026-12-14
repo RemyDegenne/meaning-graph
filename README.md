@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+> **This repository is archived. Use [LeanTrustBuilders/meaning-graph](https://github.com/LeanTrustBuilders/meaning-graph) instead**,
+> where `MeaningGraph` is now developed.
+
 # MeaningGraph
 
 What every declaration of a Lean project rests on: the constants its **type** uses, and the
